@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="">
+    <meta name="keywords" content="">
+    <title>이미지와 동영상</title>
+    <!-- favicon (웹브라우저 제목표시줄 앞 사이트 구분 아이콘(필수!!)) -->
+    <link rel="shortcut icon" href="./images/favicon1.png" type="image/x-icon">
+</head>
+<body>
+    <h1>img(inline)</h1>
+    <div class="image">
+        <img src="./images/aoa_banner.jpg" alt="접근성 오픈 아카데미 유튜브 채널, 매주 월요일 콘텐츠 업데이트! 구독해주세요.">
+        <img src="./images/qucik_topinfo.jpg" alt="오후 7시 이전 주문 시 당일 발송됩니다.">
+        <img src="./images/quick02.png" alt="네이버 톡 문의하기">
+        <img src="./images/quick03.png" alt="카톡 공유하기">
+    </div>
+    <h1>video</h1>
+    <h2>동영상 확장자가 1개 일때</h2>
+    <video src="./video/cat.mp4" autoplay muted loop controls></video>
+    <h2>동영상 확장자가 2개 이상일때</h2>
+    <video autoplay muted loop>
+        <!-- 1번 영상 : 1번이 정상 시 1번만 재생됨 -->
+        <source src="./video/coffee.mp5" type="video/mp4">
+        <!-- 2번 영상 : 1번 영상 오류시 2번만 재생됨 -->
+        <source src="./video/forest.mp4" type="video/mp4">
+    </video>
+    <h2>유튜브 영상</h2>
+    <iframe width="1335" height="751" src="https://www.youtube.com/embed/OzkJqjFwcyc?autoplay=1&mute=1&loop=1&playlist=OzkJqjFwcyc&controls=0" title="똥꼬발랄 5개월차 아기 고양이와 초보 집사의 우당탕탕 일기 | 집사의 외박 | 개냥이 | 고양이 개인기 맛집" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <!-- 복습 -->
+    <video src="./video/cat2.mp4" autoplay muted loop title="그루밍하는 고양이"></video>
+    <video src="./video/dog.mp4"autoplay muted loop title="물 마시는 강아지"></video>
+    <iframe width="1335" height="751" src="https://www.youtube.com/embed/vebF7wUQLMo?autoplay=1&mute=1&loop=1&playlist=vebF7wUQLMo&controls=0" title="흑백요리사: 요리 계급 전쟁 | 공식 예고편 | 넷플릭스" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</body>
+</html>
