@@ -75,7 +75,32 @@
 1. `<a></a>` 태그 준비
 2. 1번 링크  클릭시 이동하고 싶은 위치에 해당하는 태그에 `id="위치명"` 입력하기 예) '<bodt id="top"></body>
 3. 1번 링크에 2번 아이디 연결하기 `<a href="#이동아이디명"></a>` **(#필수)**
-## 비디오 태그
+## 이미지(img)-inline
+* <img src="이미지경로" alt="대체텍스트">
+* <img src="./naver_logo.png" alt="로고"> (X)
+* <img src="./naver_logo.png" alt="네이버"> (O)
+* <img src="./newneek_logo.png" alt="뉴닉"> (O)
+* <img src="./cart.png" alt="장바구니 버튼"> (X)
+* <img src="./cart.png" alt="장바구니 메뉴"> (X)
+* <img src="./cart.png" alt="장바구니"> (O)
+* <img src="./user.png" alt="로그인하기"> (O)
+* <img src="./user.png" alt="로그인"> (O)
+* <img src="./user.png" alt="로그인버튼"> (X)
+* <img src="./user.png" alt="로그인아이콘"> (X)
+### 이미지 필수 속성
+* src : 이미지경로(상대/절대경로)
+* alt : 대체텍스트(의미가 있는 경우 alt="의미")
+### 이미지 선택 속성
+* class, id (이미지 외 모든 태그 동일)
+## background-image (CSS 배경이미지)
+### img태그가 아닌 background-image 처리하는 경우
+* 형제, 자식, 자손 요소와 겹쳐져서 디자인 된 경우
+* 쇼핑몰 상품 썸네일, 히어로 배너, 광고배너 등..
+### 태그에 배경이미지 적용하는 작성순서
+* <태그 style="">
+* <태그 style="background-image:;">
+* <태그 style="background-image:url(경로);">
+## 비디오 태그-block
 ### 로컬 환경에 동영상 파일이 있는 경우 연결 방법
 * `<video></video>`
 * `<video src="상대경로"></video>`
@@ -106,3 +131,35 @@
 * `dt-dd` 는 h4~h6 정도로 구성된 제목과 내용이 연속적으로 2개 이상 구성되어있을 경우 사용한다.
 * `dl`의 자식은 `dt` `dd` 만 가능
 * `dt-dd` 형제는 `dt-dd`만 가능
+## Form 태그
+### `<form action="#" method="#"></form>
+* action : 사용자가 입력 또는 선택한 정보를 전송하는 주소
+    * 네이버 로그인 중이라면 아이디, 비밀번호를 네이버 서버로 전송해서 유효성 체크
+* method : action에 정보를 전송할 때 어떤 방식으로 전송할 것인지 결정하는 방식 **get, post**
+    * get : 주소창에 입력 정보를 공개, 보안(x)
+    * post : 입력 정보를 비공개, 보안(o)
+### `<input>` 입력 및 선택양식
+* `<input type="" name="" value="" id="" class="">
+* type : 용도에 따른 종류 선택 (ex) 비번=password
+* name
+    * 입력양식 : 서버 전송 시 데이터 구분을 위한 개별 이름
+    * 선택양식 : 선택 요소 2개 이상을 묶는 그룹명
+* value
+    * 입력양식 : 처음부터 입력되어있는 초기값 (수량 1)
+    * 선택양식 : 데이터 구분용 (name 의미 동일)
+* id : css or js 데이터 구분명 (name 동일 설정 가능)
+* class : 반복 디자인 사용 시 설정하는 반복이름
+### button
+* `<button type="종류"></button>`
+* `name, value`속성 사용 안함, `id+class`는 필요에 따라 사용함
+* button 
+    * submit, reset을 제외한 모든 범용적 기능
+    * 페이지 내에서 이전/다음 이동, 재생 , 일시정지, 정지 등 다양한 기능 활용
+    * 서버 전송이 아닌 조건에 따른 다른 창 띄우기 (우편번호찾기, 본인인증 등)
+* submit
+    * form action, method 방식 서버에 전송하는 데이터
+    * (예) 아이디, 비번 입력후 서버 전송해서 유효성 검사
+    * (예) 상품을 장바구니(서버)에 담기
+    * (예) 장바구니에 담은 상품을 구입해서 내 구입목록(서버)에 저장하기
+* reset
+    * 기존 데이터를 현제 페이지에서 제거, 취소할 경우

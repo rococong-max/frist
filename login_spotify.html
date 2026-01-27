@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="">
+    <meta name="keywords" content="">
+    <title>SIGN IN | Spotify</title>
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <div id="wrap">
+        <h1><a href="#"><img src="#" alt="spotify"></a></h1>
+        <div id="sign_tab_menu"><!-- tad menu (기능 명칭) -->
+            <a href="#" id="signin_page" class="active">SIGN IN</a>
+            <a href="#" id="signup_page">SIGN UP</a>
+            <!-- button도 맞지만 링크 적용을 하려면 js가 필요하므로 a를 사용하는 것이 유지보수 측면에서 더 좋음 -->
+        </div>
+        <form action="#" method="post"><!-- 서버로 전송,저장해야하는 요소들을 묶어줌 -->
+            <!-- ul-li로 구성하는 방향이 더 좋음 추후 에러 메세지가 추가될 가능성이 높기 때문-->
+            <!-- 단순히 짧고 쉬운 것이 무조건 좋은 것이 아니라 추후 추가될 기능까지 생각해야됨 -->
+            <ul>
+                <li><input type="text" placeholder="user name" name="user_name" id="user_name"></li>
+                <li><input type="password" placeholder="password" name="user_pw" id="user_pw"></li>
+                <li><button type="submit" id="sign_in_btn">SIGN IN</button></li>
+                <li id="stay_login_box"><!-- checkbox, label이 한 줄로 되어있으므로 한번 묶어줘야함! -->
+                    <input type="checkbox" name="stay_login" id="stay_login">
+                    <label for="stay_login">stay signed in</label>
+                </li>
+            </ul>
+        </form>
+        <a href="#" id="forgot_pw">Forgot password?</a>
+    </div>
+</body>
+</html>
